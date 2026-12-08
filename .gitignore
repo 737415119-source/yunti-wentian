@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 本地验证产物
+模拟器_*.save.json
+*.save.json
+_sim/
+
+# 临时截图 / 调试输出
+/out/
+/tmp/
+*.log
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 千星沙箱本地缓存
+*.bak
